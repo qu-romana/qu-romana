@@ -18,4 +18,4 @@ Applied GenAI Engineer in Riyadh. I build AI systems that are reliable enough to
 - **Published**: "Optimizing Neural Networks using Sparsity and Pruning Techniques", Journal of Computer Science, 2026
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/romanaqureshi1613/)
+[Website](https://qu-romana.github.io) · [LinkedIn](https://www.linkedin.com/in/romanaqureshi1613/)
